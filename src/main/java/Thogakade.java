@@ -10,6 +10,8 @@ public class Thogakade extends Application {
 
     @Override
     public void start(Stage stage) throws Exception {
-        stage.setScene(new Scene(FXMLLoader.load(getClass().getResource("view/CustomerView.fxml"))));
+        stage.setScene(new Scene(FXMLLoader.load(getClass().getResource("view/HomeView.fxml"))));
+        stage.setTitle("Thogakade");
+        stage.show();
     }
 }
